@@ -41,3 +41,9 @@ $ neurointerface write --device neorhythm --program alpha --minutes 20
 ```
 $ neurointerface write --device neorhythm --program gamma --power 128 --coils all --minutes 60
 ```
+
+## References
+
+- https://buglione.bio/mendi
+- https://buglione.bio/thync-vibes
+- https://buglione.bio/neorhythm

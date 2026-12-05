@@ -29,6 +29,7 @@ neurointerface.webBluetoothConnection = (device) => {
   };
 };
 
+// Buglione, A. C. (2026). Mendi [Technical Report]. https://buglione.bio/mendi
 const MENDI_SERVICE = "fc3eabb0-c6c4-49e6-922a-6e551c455af5";
 const MENDI_FRAME = "fc3eabb1-c6c4-49e6-922a-6e551c455af5";
 const MENDI_BATTERY = "fc3eabb4-c6c4-49e6-922a-6e551c455af5";
@@ -133,6 +134,7 @@ function decodeProtobuf(bytes) {
   return fields;
 }
 
+// Buglione, A. C. (2026). Thync Vibes [Technical Report]. https://buglione.bio/thync-vibes
 const THYNC_SERVICE = "3789ff10-16ad-11e4-8c21-0800200c9a66";
 const THYNC_DATA = "3789ff11-16ad-11e4-8c21-0800200c9a66";
 const SERIAL_NUMBER = "00002a25-0000-1000-8000-00805f9b34fb";
@@ -374,6 +376,7 @@ function correctEnergySegments(segments) {
 
 const roundHalfEven = (value) => { const rounded = Math.round(value); return Math.abs(value % 1) === 0.5 && rounded % 2 ? rounded - 1 : rounded; };
 
+// Buglione, A. C. (2026). NeoRhythm [Technical Report]. https://buglione.bio/neorhythm
 const NEO_SERVICE = "14b70001-c2e6-11e8-a355-529269fb1459";
 const NEO_DATA = "14b70002-c2e6-11e8-a355-529269fb1459";
 const NEO = { PROGRAM: 0x00, START: 0x02, BATTERY_REQ: 0x03, INFO_REQ: 0x07, PROGRAM_IN_PROGRESS: 0x17, START_STOP: 0x1a };
